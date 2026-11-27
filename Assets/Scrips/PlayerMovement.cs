@@ -86,11 +86,11 @@ public class PlayerMovement : MonoBehaviour
             playerVelocity.x -= drag;
         }
         
-        //attack
-        if (attackAction.IsPressed())
-        {
+        // //attack
+        // if (attackAction.IsPressed())
+        // {
             
-        }
+        // }
     }
 }
 
